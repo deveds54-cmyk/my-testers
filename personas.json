@@ -3,7 +3,7 @@
     "id": "anna",
     "platform": "android",
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
-    "goal": "Create an account and set up her first item without help.",
+    "goal": "Learner A2, app in English. Go deep on Practice > Cases: every case (Mixed, Nominative, Accusative, Dative, Genitive) and every level (All, A1-C1). Check one right answer, natural sentence, explanation, translation, right/wrong marking, and that Show hint and Chart never give the answer away. Then Practice > der die das.",
     "locale": "en-GB",
     "geo": [51.5072, -0.1276],
     "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
@@ -12,7 +12,7 @@
     "id": "malik",
     "platform": "android",
     "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
-    "goal": "Reach the main feature as fast as possible, skipping optional steps.",
+    "goal": "Learner B1, app in English, skips the intro cards. Check dark mode on every screen (case colours, contrast), then Settings: change language and back, light/dark, reset progress and check Progress is really reset. Use the Android back button everywhere.",
     "locale": "en-US",
     "geo": [40.7128, -74.006],
     "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
@@ -21,7 +21,7 @@
     "id": "layla",
     "platform": "android",
     "profile": "Pharmacist, 39, reads Arabic, expects every screen to flow right to left.",
-    "goal": "Do the main task end to end and check that text, icons and arrows are mirrored.",
+    "goal": "Learner A1, chooses Arabic at first launch. Check the whole app is right to left while German words and sentences stay left to right: Practice > Cases, der die das, Word bank (search list, filters, word card), Grammar, Settings, Android back button.",
     "locale": "ar-EG",
     "geo": [30.0444, 31.2357],
     "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
@@ -39,7 +39,7 @@
     "id": "grace",
     "platform": "android",
     "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
-    "goal": "Read every screen and complete one task without zooming.",
+    "goal": "Learner B2, app in English, 200% text. Word bank: search \"dog\" and \"der Hund\", filters, word cards. Then Progress (statistics, mistakes after a few wrong answers in Practice > Cases) and Grammar (cases, prepositions, noun endings). Report cut or overlapping text.",
     "locale": "en-US",
     "geo": [41.8781, -87.6298],
     "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
